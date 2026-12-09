@@ -37,7 +37,7 @@ US employee and sales data.
 
 ### Download
 
-[Download the Free Excel Practice Workbook](TechShift_Excel_Practice_US.xlsx)
+[Download the Free Excel Practice Workbook](TechShift_Excel_Practice.xlsx)
 
 No registration or payment required.
 
