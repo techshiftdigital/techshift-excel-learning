@@ -23,13 +23,46 @@ Excel skills used in everyday office work.
 
 Watch the series on the TechShift Digital YouTube channel.
 
-## Free Practice Resources
+## Free Excel Practice Workbook
 
-Download sample Excel files and practise the techniques
-demonstrated in our tutorials.
+Practice everyday Excel skills using realistic, fictional
+US employee and sales data.
 
-Resources will be added progressively.
+### What's Included
+- 20 fictional employee records
+- 60 sample sales transactions
+- 15 practical Excel exercises
+- Formulas, filtering, lookups, and PivotTable practice
+- Answer guide with suggested solutions
 
+### Download
+
+[Download the Free Excel Practice Workbook](TechShift_Excel_Practice_US.xlsx)
+
+No registration or payment required.
+
+🎬 WATCH THE COMPLETE EXCEL SKILLS SERIES
+
+Part 1: Essential Excel formulas and everyday workplace skills.
+https://youtu.be/RcNhX51thWQ
+
+Part 2: Text cleaning, splitting names, percentage calculations, and more.
+https://youtu.be/9ZkNnram3MQ
+
+Part 3: Rounding, formatting, Paste Special, AutoSum, and finding blank cells.
+https://youtu.be/TqYBkFN_pnQ
+
+Part 4: Transpose, logical formulas, formatting shortcuts, and worksheet protection.
+https://youtu.be/6jntaXk5DYc
+
+
+### Learn with TechShift Digital
+
+Watch practical Excel tutorials:
+https://www.youtube.com/@techshiftdigital
+
+Explore more free learning resources:
+https://techshiftdigital.com/
 ## Learn More
 
 Website: https://techshiftdigital.com/
