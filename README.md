@@ -5,6 +5,9 @@ Free Excel practice files, formulas, exercises, and learning resources by TechSh
 Free, practical Excel learning resources for students,
 job seekers, and working professionals.
 
+## Free Excel Tools
+https://techshiftdigital.com/tools/
+
 ## What You'll Find
 
 - Excel formulas and functions
